@@ -1,0 +1,1 @@
+{"description":"Rice mill ERP: gate telemetry, offline PWA, Pure FAQ CMR platform","name":"enterprise-agro-industrial-erp","private":true,"scripts":{"start":"python3 -m http.server 4173","test":"node --test tests/calc-engine.test.js tests/simulations.test.js"},"version":"1.0.0"}
